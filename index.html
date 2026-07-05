@@ -9,10 +9,6 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
-    />
-    <link
-      rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
       integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
       crossorigin="anonymous"
@@ -187,12 +183,7 @@
           />
         </div>
       </div>
-      <div class="gap-[20px] mt-[30px]">
-        <div class="swiper mySwiper">
-          <div class="swiper-wrapper"></div>
-          <div class="swiper-pagination"></div>
-        </div>
-      </div>
+      <div class="cards grid grid-cols-3 gap-[20px] mt-[30px]"></div>
     </div>
     <div
       data-aos="fade-right"
@@ -325,24 +316,6 @@
     <script src="app.js"></script>
     <script>
       AOS.init();
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
-
-    <!-- Initialize Swiper -->
-    <script>
-      var swiper = new Swiper(".mySwiper", {
-        slidesPerView: 3,
-        spaceBetween: 20,
-        loop: true,
-        pagination: {
-          el: ".swiper-pagination",
-          clickable: true,
-        },
-        navigation: {
-          nextEl: ".swiper-button-next",
-          prevEl: ".swiper-button-prev",
-        },
-      });
     </script>
   </body>
 </html>

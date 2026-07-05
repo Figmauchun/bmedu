@@ -50,12 +50,11 @@ let courses = [
 ];
 
 function Yaratish(data = courses) {
-  let cards = document.querySelector(".swiper-wrapper");
+  let cards = document.querySelector(".cards");
   if (!cards) return;
   let card = data.map((e) => {
     return `
-     <div class="swiper-slide">
-      <div 
+    <div 
         data-aos="zoom-in-up"
         data-aos-duration="1200" class="card delay-[1s] bg-[#111116] max-w-[400px] m-auto rounded-[20px]">
           <div class="card-img">
@@ -110,9 +109,7 @@ function Yaratish(data = courses) {
               </button>
             </div>
           </div>
-    </div>
-     </div>
-   `;
+    </div>`;
   });
   cards.innerHTML = card.join("");
 }
