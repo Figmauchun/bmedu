@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>EduCourse — Образовательная платформа</title>
+  </head>
+  <body class="bg-black">
+    <div class="header-box border-b-[1px] border-[#4D4D4D]">
+      <header
+        data-aos="fade-down"
+        data-aos-duration="1200"
+        class="max-w-[1240px] delay-[0.5s] m-auto flex justify-between mt-[30px] mb-[30px]"
+      >
+        <img src="./imgs/logo (1).svg" alt="Логотип" />
+        <ul class="text-[#52525B] flex gap-[25px]">
+          <li>Главная</li>
+          <li>Курсы</li>
+          <li>Направления</li>
+          <li>Блог</li>
+        </ul>
+        <div class="header-right flex gap-[35px]">
+          <select
+            onchange="window.location.href = this.value"
+            class="p-[7px] border-[1px] border-[#434346] rounded-[5px] bg-black text-[#FFFFFF]"
+            name=""
+            id=""
+          >
+            <option value="rus.html" selected>Русский</option>
+            <option value="index.html">O'zbekcha</option>
+            <option value="eng.html">English</option>
+          </select>
+          <div class="login flex gap-[15px]">
+            <button
+              class="p-[8px] bg-black text-[#FFFFFF] border-[1px] border-[#434346] rounded-[5px]"
+            >
+              Войти
+            </button>
+            <button class="p-[8px] bg-[#685FF4] rounded-[5px] text-[#FFFF]">
+              Регистрация
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+    <main class="max-w-[650px] m-auto mt-[100px] text-center">
+      <button
+        data-aos="fade-right"
+        data-aos-duration="1200"
+        class="py-[10px] delay-[1s] px-[20px] bg-[#211F4A] rounded-[25px] border-[1px] border-[#332F77] text-[#fff]"
+      >
+        Образовательная платформа №1 в Узбекистане
+      </button>
+      <h1
+        data-aos="fade-right"
+        data-aos-duration="1200"
+        class="text-[58px] delay-[1.2s] text-[#fff] font-bold mt-[50px] mb-[20px]"
+      >
+        Развивайте знания,
+        <span class="text-[#8675FD]">создавайте свое будущее</span>
+      </h1>
+      <p
+        data-aos="fade-right"
+        data-aos-duration="1200"
+        class="text-[#A1A1AA] delay-[1.4s] text-[16px] mb-[50px]"
+      >
+        Более 1000 профессиональных курсов, опыт работы над реальными проектами
+        и признанные сертификаты
+      </p>
+      <div
+        data-aos="fade-right"
+        data-aos-duration="1200"
+        class="max-w-[500px] delay-[1.5s] m-auto flex gap-[20px] text-[#ffff]"
+      >
+        <button class="py-[10px] px-[30px] bg-[#6C63FF] rounded-[15px]">
+          Начать бесплатно <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button
+          class="py-[10px] px-[20px] border-[1px] border-[#434346] rounded-[15px]"
+        >
+          Смотреть курсы
+        </button>
+      </div>
+      <div
+        data-aos="fade-right"
+        data-aos-duration="1200"
+        class="flex border-[1px] delay-[1.8s] border-[#5B5B5B] mt-[50px] rounded-[25px]"
+      >
+        <div class="info px-[45px] py-[21px] border-r border-r-[#5B5B5B]">
+          <h4 class="text-[#fff] text-[20px] mb-[10px]">50K+</h4>
+          <p class="text-[#4A4A52]">Студентов</p>
+        </div>
+        <div class="info px-[45px] py-[21px] border-r border-r-[#5B5B5B]">
+          <h4 class="text-[#fff] text-[20px] mb-[10px]">1.2K</h4>
+          <p class="text-[#4A4A52]">Курсов</p>
+        </div>
+        <div class="info px-[45px] py-[21px] border-r border-r-[#5B5B5B]">
+          <h4 class="text-[#fff] text-[20px] mb-[10px]">300+</h4>
+          <p class="text-[#4A4A52]">Экспертов</p>
+        </div>
+        <div class="info px-[45px] py-[21px]">
+          <h4 class="text-[#F59E0B] text-[20px] mb-[10px]">
+            4.9 <i class="fa-solid fa-star"></i>
+          </h4>
+          <p class="text-[#4A4A52]">Рейтинг</p>
+        </div>
+      </div>
+    </main>
+    <div class="courses max-w-[1240px] m-auto mt-[50px]">
+      <div
+        data-aos="fade-right"
+        data-aos-duration="1200"
+        class="btn-box max-w-[910px] delay-[2s] m-auto flex gap-[20px] mt-[50px] mb-[50px] py-[5px] px-[10px] rounded-[15px] border-[#4D4D4D] border-[1px] text-[#45454C]"
+      >
+        <button
+          onclick="filterdate('all')"
+          class="px-[20px] py-[8px] hover:bg-[#685FF4] hover:text-[#fff] rounded-[10px]"
+        >
+          <i class="fa-solid fa-bolt-lightning"></i>Все</button
+        ><button
+          onclick="filterdate('dasturlash')"
+          class="px-[20px] py-[8px] hover:bg-[#685FF4] hover:text-[#fff] rounded-[10px]"
+        >
+          <i class="fa-solid fa-code"></i>Программирование</button
+        ><button
+          onclick="filterdate('dizayn')"
+          class="px-[20px] py-[8px] hover:bg-[#685FF4] hover:text-[#fff] rounded-[10px]"
+        >
+          <i class="fa-solid fa-pen"></i>Дизайн</button
+        ><button
+          onclick="filterdate('data')"
+          class="px-[20px] py-[8px] hover:bg-[#685FF4] hover:text-[#fff] rounded-[10px]"
+        >
+          Данные</button
+        ><button
+          onclick="filterdate('tillar')"
+          class="px-[20px] py-[8px] hover:bg-[#685FF4] hover:text-[#fff] rounded-[10px]"
+        >
+          <i class="fa-solid fa-globe"></i>Языки</button
+        ><button
+          onclick="filterdate('biznes')"
+          class="px-[20px] py-[8px] hover:bg-[#685FF4] hover:text-[#fff] rounded-[10px]"
+        >
+          Бизнес</button
+        ><button
+          onclick="filterdate('others')"
+          class="px-[20px] py-[8px] hover:bg-[#685FF4] hover:text-[#fff] rounded-[10px]"
+        >
+          Другое
+        </button>
+      </div>
+      <div
+        data-aos="fade-right"
+        data-aos-duration="1200"
+        class="cards-top delay-[0.5s] flex justify-between"
+      >
+        <div class="top-left">
+          <h4 class="text-[32px] text-[#fff]">Популярные курсы</h4>
+          <p class="text-[16px] text-[#A1A1AA]">
+            2 курса ~ С профессиональным сертификатом
+          </p>
+        </div>
+        <div
+          class="top-right text-[#797F89] text-[16px] border-[1px] border-[#404040] py-[20px] px-[30px] rounded-[15px]"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            id="search-input"
+            class="bg-transparent outline-none"
+            type="search"
+            placeholder="Поиск курсов..."
+          />
+        </div>
+      </div>
+      <div class="cards grid grid-cols-3 gap-[20px] mt-[30px]"></div>
+    </div>
+    <div
+      data-aos="fade-right"
+      data-aos-duration="1200"
+      class="border-t-[1px] delay-[0.5s] border-[#4D4D4D] mt-[80px]"
+    >
+      <div
+        class="card-box max-w-[1240px] m-auto gap-[20px] flex mt-[100px] mb-[100px]"
+      >
+        <div
+          class="border-[1px] bg-[#111116] border-[#363636] px-[30px] py-[30px] rounded-[15px] max-w-[400px] m-auto"
+        >
+          <img src="./imgs/Frame 20.svg" alt="" />
+          <h4 class="text-[#fff] text-[20px] mt-[15px] mb-[10px]">
+            Учитесь быстро
+          </h4>
+          <p class="text-[13px] text-[#9898A0]">
+            Добивайтесь результатов в кратчайшие сроки благодаря практическим
+            программам, разработанным экспертами индустрии.
+          </p>
+        </div>
+        <div
+          class="border-[1px] bg-[#111116] border-[#363636] px-[30px] py-[30px] rounded-[15px]"
+        >
+          <img src="./imgs/Frame 23.svg" alt="" />
+          <h4 class="text-[#fff] text-[20px] mt-[15px] mb-[10px]">
+            Получите сертификат
+          </h4>
+          <p class="text-[13px] text-[#9898A0]">
+            Каждый студент, успешно завершивший курс, получает сертификат,
+            признаваемый работодателями.
+          </p>
+        </div>
+        <div
+          class="border-[1px] bg-[#111116] border-[#363636] px-[30px] py-[30px] rounded-[15px]"
+        >
+          <img src="./imgs/Frame 27.svg" alt="" />
+          <h4 class="text-[#fff] text-[20px] mt-[15px] mb-[10px]">
+            Сообщество
+          </h4>
+          <p class="text-[13px] text-[#9898A0]">
+            Присоединяйтесь к активному сообществу из более чем 50 000+
+            студентов, задавайте вопросы и развивайтесь вместе.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div
+      class="footer-box bg-[#111116] py-[50px] border-t-[1px] border-[#52525B]"
+    >
+      <footer
+        data-aos="fade-down"
+        data-aos-duration="1200"
+        class="max-w-[1240px] delay-[0.8s] m-auto text-[#4A4A52]"
+      >
+        <div class="f-top flex justify-between mb-[50px]">
+          <div class="max-w-[300px]">
+            <img src="./imgs/logo (1).svg" alt="Логотип" />
+            <p class="mt-[20px]">
+              Самая современная платформа онлайн-образования в Узбекистане.
+            </p>
+          </div>
+          <div class="">
+            <ul class="flex flex-col gap-[15px]">
+              <li>ПЛАТФОРМА</li>
+              <li>Курсы</li>
+              <li>Сертификаты</li>
+              <li>Блог</li>
+              <li>Партнеры</li>
+            </ul>
+          </div>
+          <div class="">
+            <ul class="flex flex-col gap-[15px]">
+              <li>ПОДДЕРЖКА</li>
+              <li>FAQ</li>
+              <li>Контакты</li>
+              <li>Возвраты</li>
+              <li>Конфиденциальность</li>
+            </ul>
+          </div>
+          <div class="">
+            <ul class="max-w-[270px] flex flex-col gap-[15px]">
+              <li>НОВОСТИ</li>
+              <li>Будьте в курсе новых курсов и эксклюзивных скидок.</li>
+            </ul>
+            <div class="flex gap-[20px] mt-[35px]">
+              <div
+                class="px-[20px] py-[10px] border-[1px] border-[#404040] rounded-[5px]"
+              >
+                <input
+                  class="bg-transparent outline-none"
+                  placeholder="Email..."
+                  type="text"
+                />
+              </div>
+              <button
+                class="bg-[#685FF4] px-[40px] py-[10px] rounded-[5px] text-[#fff]"
+              >
+                Подписаться
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="f-bottom mt-[50px] border-t-[1px] border-t-[#52525B]">
+          <div class="mt-[50px] flex justify-between">
+            <h4>© 2026 EduCourse. Все права защищены.</h4>
+            <div class="flex gap-[15px]">
+              <button
+                class="py-[10px] px-[20px] border-[1px] border-[#404040] rounded-[5px]"
+              >
+                Visa</button
+              ><button
+                class="py-[10px] px-[20px] border-[1px] border-[#404040] rounded-[5px]"
+              >
+                MC</button
+              ><button
+                class="py-[10px] px-[20px] border-[1px] border-[#404040] rounded-[5px]"
+              >
+                PayMe</button
+              ><button
+                class="py-[10px] px-[20px] border-[1px] border-[#404040] rounded-[5px]"
+              >
+                Click
+              </button>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="app.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
